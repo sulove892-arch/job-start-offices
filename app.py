@@ -34,7 +34,7 @@ with tab1:
     
     col_a, col_b = st.columns(2)
     with col_a:
-        input_id = st.text_input("👤 구직자 이름 / ID", "김수정_지원자", key="t1_id")
+        input_id = st.text_input("👤 구직자 이름 / ID", "김서윤_지원자", key="t1_id")
         input_job = st.text_input("🎯 희망 직무", "사무행정 및 기획", key="t1_job")
     with col_b:
         input_skills = st.text_area("🛠️ 보유 역량 / 자격증", "엑셀, 파워포인트, 문서 작성, 데이터 정리", key="t1_skills")
@@ -97,7 +97,7 @@ with tab2:
 with tab3:
     st.header("🚀 창업 성장 및 입주 부스 컨설팅")
     
-    startup_name = st.text_input("🏢 창업 아이템 / 기업명", "달빛은하 (1인 출판 및 페이퍼아트)", key="t3_name")
+    startup_name = st.text_input("🏢 창업 아이템 / 기업명", "플랫폼 / 카카오톡", key="t3_name")
     startup_stage = st.selectbox("📈 사업 단계", ["아이디어 구상 단계", "초기 창업 (입주 부스 운영)", "마케팅 및 확장 단계"], key="t3_stage")
     biz_challenge = st.text_area("❓ 주요 고민 및 요청사항", "온라인 판로 개척 및 SNS 마케팅 차별화 전략이 필요합니다.", key="t3_ch")
 
@@ -118,8 +118,8 @@ with tab3:
 with tab4:
     st.header("📊 교육 및 만족도 설문 분석 오피스")
     
-    survey_topic = st.text_input("📋 분석 대상 프로그램", "2026 국시원 시험감독관 인증교육 만족도 조사", key="t4_top")
-    raw_feedback = st.text_area("📝 수합된 정성적 피드백 / 응답 내용", "전반적인 강의 내용이 매우 유익했으나 실습 시간이 조금 더 길었으면 좋겠습니다. 장소 안내가 더 명확했으면 합니다.", key="t4_fb")
+    survey_topic = st.text_input("📋 분석 대상 프로그램", "2026 창업 사업계획서 작성교육 만족도 조사", key="t4_top")
+    raw_feedback = st.text_area("📝 수합된 정성적 피드백 / 응답 내용", "전반적인 강의 내용이 매우 유익했으나 실습 시간이 조금 더 길었으면 좋겠습니다. ", key="t4_fb")
 
     if st.button("🚀 설문 인사이트 분석 실행", type="primary", key="t4_btn"):
         if not api_key:
